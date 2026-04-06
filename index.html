@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>Обучающая программа‑квиз: Преступление и правонарушение</title>
+  <link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'&gt;&lt;path fill='%230b3b62' d='M32 6c1.1 0 2 .9 2 2v6h10c1.1 0 2 .9 2 2 0 .4-.1.8-.4 1.1L38 29.6V46h8c1.1 0 2 .9 2 2v8H16v-8c0-1.1.9-2 2-2h8V29.6L18.4 17.1c-.3-.3-.4-.7-.4-1.1 0-1.1.9-2 2-2h10V8c0-1.1.9-2 2-2z'/&gt;&lt;path fill='%2316a085' d='M22 22 14 36h16L22 22zm20 0-8 14h16L42 22z'/&gt;&lt;/svg&gt;" rel="icon"/>
+  <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#main">УЛЫБНИСЬ, ДУРАК</a>
+
+<header class="app-header">
+  <div class="header-container">
+    <div class="brand-centered">
+      <div class="brand-title">Преступление и правонарушение</div>
+      <div class="brand-subtitle">программа-квиз</div>
+    </div>
+    <nav aria-label="Главное меню" class="nav-right">
+      <button class="nav-btn is-active" data-nav="home" type="button">Главная</button>
+      <button class="nav-btn" data-nav="instructions" type="button">Инструкция</button>
+      <button class="nav-btn" data-nav="sources" type="button">Источники</button>
+    </nav>
+  </div>
+</header>
+
+<main class="app-main" id="main">
+  <!-- Главная страница -->
+  <section aria-labelledby="homeTitle" class="section is-active" id="home">
+    <div class="card hero">
+      <div class="cover-wrap">
+        <div aria-label="Главная страница" class="cover-sheet">
+          <div class="cover-top">
+            <div class="cover-line">Министерство науки и высшего образования Российской Федерации</div>
+            <div class="cover-line"><strong>ФГБОУ ВО «Поволжский государственный университет телекоммуникаций и информатики»</strong></div>
+            <div class="cover-line">Кафедра <span id="coverDept">связей с общественностью</span></div>
+          </div>
+          <div class="cover-center">
+            <div class="cover-kind">ОБУЧАЮЩАЯ ПРОГРАММА‑КВИЗ</div>
+            <div class="cover-title">«<span id="coverTheme">Преступление и правонарушение</span>»</div>
+            <div class="cover-subtitle">по дисциплине «<span id="coverDiscipline">Правоведение</span>»</div>
+          </div>
+          <div class="cover-meta">
+            <div class="cover-meta-col">
+              <div><strong>Выполнили:</strong></div>
+              <div><span id="coverAuthor1">Коняшкин Никита</span>, <span id="coverAuthor2">Тишков Илья</span></div>
+              <div>группа <span id="coverGroup">ПрИ‑31</span></div>
+            </div>
+            <div class="cover-meta-col">
+              <div><strong>Руководитель:</strong></div>
+              <div><span id="coverSupervisor">Шеремеев Евгений Евгеньевич</span></div>
+              <div>Должность: <span id="coverSupervisorRole">Доцент кафедры связей с общественностью</span></div>
+            </div>
+          </div>
+          <div class="cover-bottom">
+            <span id="coverCity">Самара</span> — <span id="coverYear">2026</span>
+          </div>
+        </div>
+        <div class="hero-side">
+          <h1 id="homeTitle">Обучающая программа‑квиз</h1>
+          <p class="lead">Тема: <strong id="uiTopicLine">преступление, правонарушение и юридическая ответственность</strong>. Программа сочетает теоретический материал и квиз‑вопросы для самопроверки.</p>
+          <div aria-label="Ключевые параметры программы" class="badge">
+            <div class="badge-row"><span class="badge-k">Разделы</span><span class="badge-v">Теория · Квиз · Инструкция · Источники</span></div>
+            <div class="badge-row"><span class="badge-k">Вопросов</span><span class="badge-v"><span id="totalQuestionsHome">25</span></span></div>
+            <div class="badge-row"><span class="badge-k">Режим</span><span class="badge-v">самопроверка</span></div>
+          </div>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="goTheoryBtn" type="button">Открыть теорию</button>
+            <button class="btn btn-ghost" id="goQuestBtn" type="button">Перейти к квизу</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Теория -->
+  <section aria-labelledby="theoryTitle" class="section" id="theory">
+    <div class="card">
+      <h2 id="theoryTitle">Теория по теме</h2>
+      <p class="muted">Материал изложен в учебном стиле и служит основой для прохождения квиза.</p>
+      <div class="prose">
+        <p><strong>Правонарушение</strong> — это виновное, противоправное деяние (действие или бездействие), причиняющее вред обществу, государству или отдельным лицам, за которое законодательством предусмотрена юридическая ответственность. Правонарушение характеризуется несколькими ключевыми признаками. Во-первых, это противоправность, то есть деяние нарушает норму права, запрещено законом. Во-вторых, виновность — деяние совершено умышленно или по неосторожности. В-третьих, общественная опасность (вредность) — деяние причиняет вред охраняемым законом отношениям. И наконец, наказуемость — за деяние предусмотрена юридическая ответственность.</p>
+        <p>Для квалификации правонарушения необходимо установить его юридический состав, включающий четыре элемента. Объект — это общественные отношения, охраняемые правом, которым причиняется вред. Объективная сторона представляет собой внешнее проявление правонарушения: деяние, последствия, причинная связь, время, место и способ совершения. Субъект — это лицо, совершившее правонарушение, обладающее деликтоспособностью (достижение определенного возраста, вменяемость). Субъективная сторона отражает внутреннее отношение лица к содеянному: вина, мотив и цель. Отсутствие хотя бы одного из этих элементов означает, что ответственность за данное правонарушение не наступает.</p>
+        <p><strong>Преступление</strong> является наиболее опасным видом правонарушений, запрещённым Уголовным кодексом РФ. Оно отличается повышенной общественной опасностью и влечёт уголовную ответственность. Проступки же подразделяются на административные (нарушающие нормы административного права, предусмотренные КоАП РФ), дисциплинарные (связанные с нарушением трудовой, служебной, воинской дисциплины) и гражданско-правовые (нарушающие имущественные и личные неимущественные права).</p>
+        <p><strong>Юридическая ответственность</strong> выступает реакцией государства на совершённое правонарушение. Она подразделяется на несколько видов. Уголовная ответственность наступает за преступления и является самым строгим видом (лишение свободы, штрафы и другие наказания). Административная ответственность применяется за административные правонарушения (штрафы, предупреждения, административный арест до 15 суток). Дисциплинарная ответственность наступает за нарушение трудовой дисциплины (замечание, выговор, увольнение). Гражданско-правовая ответственность связана с нарушением договорных обязательств или причинением вреда (возмещение убытков, компенсация морального вреда).</p>
+        <p><strong>Уголовный кодекс РФ</strong> является основным источником уголовного права, устанавливающим преступность и наказуемость деяний. Согласно статье 14 УК РФ, преступление — это виновно совершенное общественно опасное деяние, запрещенное УК под угрозой наказания. Формы вины, определенные в статьях 24-26 УК РФ, включают умысел (прямой и косвенный) и неосторожность (легкомыслие и небрежность). Глава 8 УК РФ предусматривает обстоятельства, исключающие преступность деяния: необходимая оборона, крайняя необходимость, задержание преступника и другие.</p>
+        <p>Статья 44 УК РФ устанавливает виды наказаний: штраф, лишение права занимать определенные должности, обязательные работы, исправительные работы, ограничение свободы, лишение свободы на определенный срок, пожизненное лишение свободы. Статья 61 УК РФ определяет обстоятельства, смягчающие наказание: явка с повинной, наличие несовершеннолетних детей, совершение преступления впервые, активное способствование раскрытию преступления. Статья 63 УК РФ, напротив, устанавливает отягчающие обстоятельства: рецидив, совершение преступления в составе группы лиц, особо активная роль, использование доверия.</p>
+        <p>По степени тяжести преступления подразделяются на категории согласно статье 15 УК РФ. Преступления небольшой тяжести — это умышленные и неосторожные деяния, наказание за которые не превышает 3 лет лишения свободы. Преступления средней тяжести — умышленные деяния до 5 лет, неосторожные — свыше 3 лет. Тяжкие преступления — умышленные деяния до 10 лет лишения свободы. Особо тяжкие преступления — умышленные деяния свыше 10 лет лишения свободы или более строгое наказание.</p>
+        <p>Уголовный кодекс РФ также предусматривает основания для освобождения от уголовной ответственности. Статья 75 УК РФ устанавливает освобождение в связи с деятельным раскаянием. Статья 76 УК РФ — в связи с примирением с потерпевшим. Статья 78 УК РФ — в связи с истечением сроков давности.</p>
+        <p class="muted"><strong>Совет:</strong> перед прохождением квиза внимательно изучите теорию — все вопросы основаны на этом материале.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Форма регистрации -->
+  <section aria-labelledby="regTitle" class="section" id="registration">
+    <div class="card">
+      <h2 id="regTitle">Регистрация участника</h2>
+      <p class="muted">Пожалуйста, заполните форму перед началом прохождения квиза</p>
+      <div class="registration-form">
+        <div class="form-group">
+          <label for="firstName">Имя:</label>
+          <input type="text" id="firstName" placeholder="Введите ваше имя" />
+        </div>
+        <div class="form-group">
+          <label for="lastName">Фамилия:</label>
+          <input type="text" id="lastName" placeholder="Введите вашу фамилию" />
+        </div>
+        <div class="form-group">
+          <label for="group">Группа:</label>
+          <input type="text" id="group" placeholder="Введите вашу группу (например, ПрИ-31)" />
+        </div>
+        <button class="btn btn-primary" id="startQuizBtn" type="button">Начать квиз</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Квиз -->
+  <section aria-labelledby="questTitle" class="section" id="quest">
+    <div class="card">
+      <div class="quest-head">
+        <div>
+          <h2 id="questTitle">Квиз‑вопросы</h2>
+          <p class="muted">Выберите все правильные варианты и нажмите «Ответить».</p>
+        </div>
+        <div aria-label="Статус прохождения" class="quest-meta">
+          <div class="meta-item"><span class="meta-k">Вопрос</span><span class="meta-v"><span id="qIndex">1</span>/<span id="qTotal">25</span></span></div>
+        </div>
+      </div>
+      <div aria-label="Прогресс" class="progress">
+        <div class="progress-bar" id="progressBar" style="width:0%"></div>
+      </div>
+      <div aria-live="polite" class="quiz-area" id="quizArea"></div>
+      <div aria-live="polite" class="feedback" id="feedback" role="status"></div>
+      <div class="actions-row" id="quizControls">
+        <button class="btn btn-ghost" disabled id="prevBtn" type="button">Назад</button>
+        <button class="btn btn-primary" id="answerBtn" type="button">Ответить</button>
+        <button class="btn btn-ghost" id="nextBtn" type="button">Далее</button>
+        <button class="btn btn-danger" id="finishBtn" type="button">Завершить</button>
+      </div>
+      <div class="results" hidden id="results"></div>
+    </div>
+  </section>
+
+  <!-- Инструкция -->
+  <section aria-labelledby="instTitle" class="section" id="instructions">
+    <div class="card">
+      <h2 id="instTitle">Инструкция по прохождению квиза</h2>
+      <div class="prose">
+        <h3 class="h3">Как проходить</h3>
+        <ol class="list">
+          <li>Откройте раздел <strong>«Теория»</strong> и прочитайте материал — он нужен для ответов.</li>
+          <li>Заполните форму регистрации (Имя, Фамилия, Группа).</li>
+          <li>Перейдите в раздел <strong>«Квиз»</strong>. Каждый вопрос может иметь <strong>1 или несколько</strong> верных вариантов.</li>
+          <li>Отметьте галочками <strong>все</strong> варианты, которые считаете правильными, затем нажмите <strong>«Ответить»</strong>.</li>
+          <li>После проверки прочитайте пояснение.</li>
+          <li>Кнопка <strong>«Далее»</strong> доступна всегда. Можно вернуться кнопкой <strong>«Назад»</strong>.</li>
+          <li>В конце нажмите <strong>«Завершить»</strong>, чтобы увидеть итог и скачать сертификат.</li>
+        </ol>
+        <h3 class="h3">Как считается результат</h3>
+        <ul class="list">
+          <li>Ответ засчитывается как правильный, если выбраны <strong>все</strong> верные варианты.</li>
+          <li>В «Итогах» можно перейти к любому вопросу из списка ошибок.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Источники с картинками -->
+  <section aria-labelledby="sourcesTitle" class="section" id="sources">
+    <div class="card">
+      <h2 id="sourcesTitle">Список источников</h2>
+      <div class="sources-two-columns">
+        <div class="source-item">
+          <a href="https://www.consultant.ru/document/cons_doc_LAW_10699/" target="_blank">
+            <img src="ukrf.jpg" alt="Уголовный кодекс РФ" class="source-img">
+            <div class="source-caption">Уголовный кодекс РФ — Consultant.ru</div>
+          </a>
+        </div>
+        <div class="source-item">
+          <a href="https://openedo.mrsu.ru/catalog/Gumanitarnie/2018/PDF/pravovedenie.pdf" target="_blank">
+            <img src="malko.jpg" alt="Учебник Правоведение" class="source-img">
+            <div class="source-caption">Малько А.В., Субочев В.В. — Открыть PDF</div>
+          </a>
+        </div>
+      </div>
+      <div class="sources-list">
+        <ol class="refs">
+          <li>Конституция Российской Федерации (действующая редакция).</li>
+          <li><strong>Уголовный кодекс Российской Федерации</strong> (УК РФ) от 13.06.1996 № 63-ФЗ.</li>
+          <li>Кодекс Российской Федерации об административных правонарушениях (КоАП РФ).</li>
+          <li>Трудовой кодекс Российской Федерации.</li>
+          <li>Гражданский кодекс Российской Федерации (ГК РФ).</li>
+          <li><strong>Малько А.В., Субочев В.В.</strong> Правоведение: учебник. — М.: Норма : ИНФРА‑М, 2018.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="app-footer">
+  <div class="footer-inner">
+    <div>© <span id="year"></span> · Программа-квиз «Преступление и правонарушение»</div>
+    <div class="muted">Разработчики: Коняшкин Никита, Тишков Илья · ПрИ‑31</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
